@@ -1,0 +1,18 @@
+# Build output
+bin/
+obj/
+TestResults/
+
+# IDE state
+.vs/
+.idea/
+*.user
+
+# Agent work folder: run logs, reports and scripts that name local files
+.agent-work/
+
+# Backup volumes and the listings the tool writes next to extracted files
+*.tib
+*.tibx
+*.tibtest
+_tibextract-*.tsv
